@@ -4,10 +4,19 @@
         <title>Chevereto Blog</title>
         <link>https://blog.chevereto.com/</link>
         <description>All about Chevereto updates, development and more.</description>
-        <lastBuildDate>Tue, 15 Dec 2026 14:15:33 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 17:37:16 GMT</lastBuildDate>
         <docs>http://blogs.law.harvard.edu/tech/rss</docs>
         <generator>https://github.com/webmasterish/vuepress-plugin-feed</generator>
         <atom:link href="https://blog.chevereto.com/feed.atom" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Chevereto 5.0 (Pachuco)]]></title>
+            <link>https://blog.chevereto.com/2026/12/15/chevereto-5-0/</link>
+            <guid>https://blog.chevereto.com/2026/12/15/chevereto-5-0/</guid>
+            <pubDate>Tue, 15 Dec 2026 17:36:09 GMT</pubDate>
+            <description><![CDATA[New major release available]]></description>
+            <enclosure url="https://blog.chevereto.com/photos/2026/marek-piwnicki-W_IGb_0nEcc-unsplash.jpg">
+            </enclosure>
+        </item>
         <item>
             <title><![CDATA[Maintenance update V4.5.9]]></title>
             <link>https://blog.chevereto.com/2026/11/02/chevereto-4-5-9/</link>
@@ -177,15 +186,6 @@
             <pubDate>Sat, 01 Jun 2024 15:59:43 GMT</pubDate>
             <description><![CDATA[June 2024]]></description>
             <enclosure url="https://blog.chevereto.com/photos/2024/pexels-no-name-14543-66997.jpg">
-            </enclosure>
-        </item>
-        <item>
-            <title><![CDATA[Tiempos 2024/05]]></title>
-            <link>https://blog.chevereto.com/2024/05/01/tiempos-24/</link>
-            <guid>https://blog.chevereto.com/2024/05/01/tiempos-24/</guid>
-            <pubDate>Wed, 01 May 2024 08:50:17 GMT</pubDate>
-            <description><![CDATA[May 2024]]></description>
-            <enclosure url="https://blog.chevereto.com/photos/2024/ben-collins-SpDOwp6PnBs-unsplash.jpg">
             </enclosure>
         </item>
     </channel>

@@ -6,6 +6,14 @@
     "description": "All about Chevereto updates, development and more.",
     "items": [
         {
+            "id": "https://blog.chevereto.com/2026/12/15/chevereto-5-0/",
+            "url": "https://blog.chevereto.com/2026/12/15/chevereto-5-0/",
+            "title": "Chevereto 5.0 (Pachuco)",
+            "summary": "New major release available",
+            "image": "https://blog.chevereto.com/photos/2026/marek-piwnicki-W_IGb_0nEcc-unsplash.jpg",
+            "date_modified": "2026-12-15T17:36:09.000Z"
+        },
+        {
             "id": "https://blog.chevereto.com/2026/11/02/chevereto-4-5-9/",
             "url": "https://blog.chevereto.com/2026/11/02/chevereto-4-5-9/",
             "title": "Maintenance update V4.5.9",
@@ -156,14 +164,6 @@
             "summary": "June 2024",
             "image": "https://blog.chevereto.com/photos/2024/pexels-no-name-14543-66997.jpg",
             "date_modified": "2024-06-01T15:59:43.000Z"
-        },
-        {
-            "id": "https://blog.chevereto.com/2024/05/01/tiempos-24/",
-            "url": "https://blog.chevereto.com/2024/05/01/tiempos-24/",
-            "title": "Tiempos 2024/05",
-            "summary": "May 2024",
-            "image": "https://blog.chevereto.com/photos/2024/ben-collins-SpDOwp6PnBs-unsplash.jpg",
-            "date_modified": "2024-05-01T08:50:17.000Z"
         }
     ]
 }

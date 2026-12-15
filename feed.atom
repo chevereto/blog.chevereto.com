@@ -2,11 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.chevereto.com/</id>
     <title>Chevereto Blog</title>
-    <updated>2026-12-15T14:15:33.566Z</updated>
+    <updated>2026-12-15T17:37:16.795Z</updated>
     <generator>https://github.com/webmasterish/vuepress-plugin-feed</generator>
     <link rel="alternate" href="https://blog.chevereto.com/"/>
     <link rel="self" href="https://blog.chevereto.com/feed.atom"/>
     <subtitle>All about Chevereto updates, development and more.</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Chevereto 5.0 (Pachuco)]]></title>
+        <id>https://blog.chevereto.com/2026/12/15/chevereto-5-0/</id>
+        <link href="https://blog.chevereto.com/2026/12/15/chevereto-5-0/">
+        </link>
+        <updated>2026-12-15T17:36:09.000Z</updated>
+        <summary type="html"><![CDATA[New major release available]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Maintenance update V4.5.9]]></title>
         <id>https://blog.chevereto.com/2026/11/02/chevereto-4-5-9/</id>
@@ -158,13 +166,5 @@
         </link>
         <updated>2024-06-01T15:59:43.000Z</updated>
         <summary type="html"><![CDATA[June 2024]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tiempos 2024/05]]></title>
-        <id>https://blog.chevereto.com/2024/05/01/tiempos-24/</id>
-        <link href="https://blog.chevereto.com/2024/05/01/tiempos-24/">
-        </link>
-        <updated>2024-05-01T08:50:17.000Z</updated>
-        <summary type="html"><![CDATA[May 2024]]></summary>
     </entry>
 </feed>
